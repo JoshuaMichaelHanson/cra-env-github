@@ -1,0 +1,107 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #1a1a2e;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: white;
+}
+
+.cs601-logo {
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: #61dafb;
+  margin: 10px 0;
+  font-size: 2.5rem;
+}
+
+h2 {
+  color: #ff6b6b;
+  margin: 10px 0;
+  font-size: 1.8rem;
+}
+
+h3 {
+  color: #4ecdc4;
+  margin: 15px 0;
+  font-size: 1.4rem;
+}
+
+.demo-section, .warning-section, .solution-section {
+  background-color: #16213e;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.token-display {
+  background-color: #0f3460;
+  padding: 15px;
+  border-radius: 5px;
+  border-left: 4px solid #ff6b6b;
+  text-align: left;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.token-display p {
+  margin: 8px 0;
+  word-break: break-all;
+}
+
+.warning-list, .solution-list {
+  text-align: left;
+  list-style-position: inside;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.warning-list li {
+  margin: 10px 0;
+}
+
+.solution-list li {
+  margin: 8px 0;
+  color: #4ecdc4;
+}
+
+.warning-section {
+  border: 2px solid #ff6b6b;
+}
+
+.solution-section {
+  border: 2px solid #4ecdc4;
+}
+
+.instructions {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #e94560;
+  border-radius: 5px;
+  max-width: 800px;
+}
+
+.small-text {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+code {
+  background-color: #0f3460;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+}
