@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cra-env-github/static/css/main.1f3dac5b.css",
+    "main.js": "/cra-env-github/static/js/main.0c19fbe2.js",
+    "static/js/453.d2c1668c.chunk.js": "/cra-env-github/static/js/453.d2c1668c.chunk.js",
+    "index.html": "/cra-env-github/index.html",
+    "main.1f3dac5b.css.map": "/cra-env-github/static/css/main.1f3dac5b.css.map",
+    "main.0c19fbe2.js.map": "/cra-env-github/static/js/main.0c19fbe2.js.map",
+    "453.d2c1668c.chunk.js.map": "/cra-env-github/static/js/453.d2c1668c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f3dac5b.css",
+    "static/js/main.0c19fbe2.js"
+  ]
+}
